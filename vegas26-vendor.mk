@@ -21,10 +21,10 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.product.device.canonical=vegas
 
 
-# Google apps (MindTheGapps, branch cinnamonbun, in vendor/gapps; see the
-# local manifest in the device README). Required: the eSIM app (EuiccGoogle)
-# needs GMS, and Android Auto needs GMS and a preinstalled AndroidAutoStub.
-$(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
+# Google apps, optional (MindTheGapps, branch cinnamonbun, in vendor/gapps;
+# see the local manifest in the device README). Not needed by the eSIM app
+# (EuiccGoogle, below). Android Auto needs GMS and a preinstalled AndroidAutoStub.
+$(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
 
 # Google eSIM LPA. The euicc feature is declared by the stock vendor.
 PRODUCT_PACKAGES += \
