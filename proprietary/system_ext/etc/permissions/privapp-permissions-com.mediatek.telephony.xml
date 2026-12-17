@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 摘自原厂 system_ext/etc/permissions/system-ext-permissions-mediatek.xml 中 com.mediatek.telephony 一段 -->
+<permissions>
+    <privapp-permissions package="com.mediatek.telephony">
+        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+        <permission name="android.permission.READ_PRECISE_PHONE_STATE"/>
+    </privapp-permissions>
+</permissions>

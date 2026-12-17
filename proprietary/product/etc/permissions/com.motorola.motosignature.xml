@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 原厂这个库在 /system/framework，这里随相机一起放在 product 分区 -->
+<permissions>
+    <library name="com.motorola.motosignature"
+             file="/product/framework/com.motorola.motosignature.jar"/>
+</permissions>

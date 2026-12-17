@@ -1,0 +1,121 @@
+// vegas26 proprietary files, from the stock W1WEOS36.48-22-3-3-4-7 images.
+
+// Moto camera, installed as is with the stock signature
+android_app_import {
+    name: "MotCamera5",
+    apk: "proprietary/product/priv-app/MotCamera5/MotCamera5.apk",
+    presigned: true,
+    // Don't touch the APK, it has a v2 signature
+    preprocessed: true,
+    privileged: true,
+    product_specific: true,
+    // No dexpreopt, as on stock
+    dex_preopt: {
+        enabled: false,
+    },
+    // Needs the com.motorola.motosignature library, which is copied by
+    // vegas26-vendor.mk, not a build module
+    enforce_uses_libs: false,
+}
+
+// Google eSIM LPA, signed by Google (same certificate as stock).
+// Installed as is.
+android_app_import {
+    name: "EuiccGoogle",
+    apk: "proprietary/product/priv-app/EuiccGoogle/EuiccGoogle.apk",
+    presigned: true,
+    preprocessed: true,
+    privileged: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+// ===== MTK IMS (VoLTE / VoWiFi), from stock system_ext =====
+
+// ImsService uses sharedUserId="android.uid.phone", so it is re-signed
+// with the platform key.
+android_app_import {
+    name: "ImsService",
+    apk: "proprietary/system_ext/priv-app/ImsService/ImsService.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    // Needs moto-telephony, a stub in the device tree
+    enforce_uses_libs: false,
+}
+
+// MTK telephony assist (com.mediatek.telephony): IWLAN network and data
+// services and QualifiedNetworksService for Wi-Fi calling. The stock vendor
+// overlays point the framework to this package.
+android_app_import {
+    name: "MtkTelephonyAssist",
+    apk: "proprietary/system_ext/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+// MTK IMS interfaces (IMtkImsService, ...) used by ImsService. On the boot
+// classpath, as on stock.
+dex_import {
+    name: "mediatek-ims-base",
+    jars: ["proprietary/system_ext/framework/mediatek-ims-base.jar"],
+    system_ext_specific: true,
+    // Required for system_ext boot jars, as in LineageOS hardware/mediatek
+    use_generic_config: true,
+}
+
+// ImsService loads mtk_vt_wrapper at startup and crashes without it.
+// Video calling itself is disabled (no vtservice).
+cc_prebuilt_library_shared {
+    name: "libmtk_vt_wrapper",
+    srcs: ["proprietary/system_ext/lib64/libmtk_vt_wrapper.so"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: { none: true },
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.videotelephony@1.0",
+    srcs: ["proprietary/system_ext/lib64/vendor.mediatek.hardware.videotelephony@1.0.so"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: { none: true },
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.mediatek.hardware.videotelephony-V1-ndk",
+    srcs: ["proprietary/system_ext/lib64/vendor.mediatek.hardware.videotelephony-V1-ndk.so"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: { none: true },
+}
+
+cc_prebuilt_library_shared {
+    name: "libvcodec_cap",
+    srcs: ["proprietary/system_ext/lib64/libvcodec_cap.so"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: { none: true },
+}
+
+cc_prebuilt_library_shared {
+    name: "libvcodec_capenc",
+    srcs: ["proprietary/system_ext/lib64/libvcodec_capenc.so"],
+    compile_multilib: "64",
+    system_ext_specific: true,
+    check_elf_files: false,
+    strip: { none: true },
+}
