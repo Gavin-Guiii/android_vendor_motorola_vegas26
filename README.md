@@ -6,20 +6,19 @@ These files belong to Motorola, MediaTek and Google.
 
 | Path | What |
 |---|---|
-| `images/vendor.img` | stock vendor partition (Android 13, VNDK 33), used as is |
-| `proprietary/product/` | Moto camera (MotCamera5) and Google eSIM LPA (EuiccGoogle) |
-| `proprietary/system_ext/` | MTK IMS (ImsService, MtkTelephonyAssist) and its libraries |
-| `proprietary/vendor_dlkm/` | `fpsgo.ko`, the only kernel module without source |
+| `proprietary/` | files extracted from the stock firmware |
+| `Android.bp`, `Android.mk`, `*.mk` | generated build files, don't edit |
+| `extra/` | files that aren't in the stock firmware as is: newer Google eSIM LPA (EuiccGoogle), permission files. Maintained by hand |
+| `images/vendor.img` | stock vendor partition (Android 13, VNDK 33), until the vendor partition is built from `proprietary/` |
+
+Everything except `extra/`, `images/` and this file is regenerated from the
+stock firmware zip by the scripts in the device tree:
+
+```
+cd device/motorola/vegas26
+./extract-files.py <stock firmware>.zip   # extract and generate
+./setup-makefiles.py                      # only generate the build files
+```
 
 `images/vendor.img` and `MotCamera5.apk` are larger than 100 MB and are
 stored with Git LFS. Clone with LFS (`repo init --git-lfs`).
-
-## TODO
-
-Depend less on Motorola's prebuilt files:
-
-- Build the vendor partition from extracted blobs (extract-utils) instead
-  of shipping the stock `vendor.img`. This would also let us drop the
-  `device_lineage_sepolicy` patches in the device tree.
-- Or extract the files from the stock firmware at build time, so this repo
-  no longer has to store them.

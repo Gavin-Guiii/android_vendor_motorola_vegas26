@@ -1,0 +1,13 @@
+// Google eSIM LPA, signed by Google (same certificate as stock), newer than
+// the one in the stock firmware. Installed as is.
+android_app_import {
+    name: "EuiccGoogle",
+    apk: "EuiccGoogle/EuiccGoogle.apk",
+    presigned: true,
+    preprocessed: true,
+    privileged: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
