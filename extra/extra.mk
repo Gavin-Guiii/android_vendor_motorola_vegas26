@@ -30,3 +30,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(VEGAS26_EXTRA)/permissions/privapp-permissions-com.mediatek.ims.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.mediatek.ims.xml \
     $(VEGAS26_EXTRA)/permissions/privapp-permissions-com.mediatek.telephony.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.mediatek.telephony.xml
+
+# Keep Android 17 libraries out of the vendor partition, see Android.bp
+PRODUCT_PACKAGES += \
+    vegas26_vendor_overrides
+
+# Modem files link, see Android.bp
+PRODUCT_PACKAGES += \
+    vendor_etc_mdota

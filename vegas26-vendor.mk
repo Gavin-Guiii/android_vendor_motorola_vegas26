@@ -6,6 +6,8 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/motorola/vegas26
 
 PRODUCT_COPY_FILES += \
+    vendor/motorola/vegas26/proprietary/odm/etc/vintf/manifest_dn.xml:$(TARGET_COPY_OUT_ODM)/etc/vintf/manifest_dn.xml \
+    vendor/motorola/vegas26/proprietary/odm/etc/vintf/manifest_n.xml:$(TARGET_COPY_OUT_ODM)/etc/vintf/manifest_n.xml \
     vendor/motorola/vegas26/proprietary/product/etc/permissions/com.motorola.camera5.vegas.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera5.vegas.xml \
     vendor/motorola/vegas26/proprietary/product/etc/permissions/com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.motorola.camera5.xml \
     vendor/motorola/vegas26/proprietary/product/etc/permissions/privapp-permissions-com.motorola.camera5.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-com.motorola.camera5.xml \
@@ -66,9 +68,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/bin/audiocmdservice_atci:$(TARGET_COPY_OUT_VENDOR)/bin/audiocmdservice_atci \
     vendor/motorola/vegas26/proprietary/vendor/bin/autobt:$(TARGET_COPY_OUT_VENDOR)/bin/autobt \
     vendor/motorola/vegas26/proprietary/vendor/bin/aw883xx_cali:$(TARGET_COPY_OUT_VENDOR)/bin/aw883xx_cali \
+    vendor/motorola/vegas26/proprietary/vendor/bin/awk:$(TARGET_COPY_OUT_VENDOR)/bin/awk \
     vendor/motorola/vegas26/proprietary/vendor/bin/batch:$(TARGET_COPY_OUT_VENDOR)/bin/batch \
     vendor/motorola/vegas26/proprietary/vendor/bin/batt_health:$(TARGET_COPY_OUT_VENDOR)/bin/batt_health \
     vendor/motorola/vegas26/proprietary/vendor/bin/bip_ap:$(TARGET_COPY_OUT_VENDOR)/bin/bip_ap \
+    vendor/motorola/vegas26/proprietary/vendor/bin/boringssl_self_test64:$(TARGET_COPY_OUT_VENDOR)/bin/boringssl_self_test64 \
     vendor/motorola/vegas26/proprietary/vendor/bin/bt_dump:$(TARGET_COPY_OUT_VENDOR)/bin/bt_dump \
     vendor/motorola/vegas26/proprietary/vendor/bin/capsense_reset:$(TARGET_COPY_OUT_VENDOR)/bin/capsense_reset \
     vendor/motorola/vegas26/proprietary/vendor/bin/ccci_mdinit:$(TARGET_COPY_OUT_VENDOR)/bin/ccci_mdinit \
@@ -78,6 +82,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/bin/conninfra_loader:$(TARGET_COPY_OUT_VENDOR)/bin/conninfra_loader \
     vendor/motorola/vegas26/proprietary/vendor/bin/dmabuf_dump:$(TARGET_COPY_OUT_VENDOR)/bin/dmabuf_dump \
     vendor/motorola/vegas26/proprietary/vendor/bin/dmc_core:$(TARGET_COPY_OUT_VENDOR)/bin/dmc_core \
+    vendor/motorola/vegas26/proprietary/vendor/bin/dumpsys:$(TARGET_COPY_OUT_VENDOR)/bin/dumpsys \
     vendor/motorola/vegas26/proprietary/vendor/bin/eara_io_service:$(TARGET_COPY_OUT_VENDOR)/bin/eara_io_service \
     vendor/motorola/vegas26/proprietary/vendor/bin/factory:$(TARGET_COPY_OUT_VENDOR)/bin/factory \
     vendor/motorola/vegas26/proprietary/vendor/bin/fpc_tee_test:$(TARGET_COPY_OUT_VENDOR)/bin/fpc_tee_test \
@@ -170,6 +175,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/bin/kpgather:$(TARGET_COPY_OUT_VENDOR)/bin/kpgather \
     vendor/motorola/vegas26/proprietary/vendor/bin/kpreadwrite:$(TARGET_COPY_OUT_VENDOR)/bin/kpreadwrite \
     vendor/motorola/vegas26/proprietary/vendor/bin/lbs_hidl_service:$(TARGET_COPY_OUT_VENDOR)/bin/lbs_hidl_service \
+    vendor/motorola/vegas26/proprietary/vendor/bin/logwrapper:$(TARGET_COPY_OUT_VENDOR)/bin/logwrapper \
     vendor/motorola/vegas26/proprietary/vendor/bin/mbm_spy:$(TARGET_COPY_OUT_VENDOR)/bin/mbm_spy \
     vendor/motorola/vegas26/proprietary/vendor/bin/mcDriverDaemon:$(TARGET_COPY_OUT_VENDOR)/bin/mcDriverDaemon \
     vendor/motorola/vegas26/proprietary/vendor/bin/memtest_mode:$(TARGET_COPY_OUT_VENDOR)/bin/memtest_mode \
@@ -198,13 +204,17 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/bin/rkp_factory_extraction_tool:$(TARGET_COPY_OUT_VENDOR)/bin/rkp_factory_extraction_tool \
     vendor/motorola/vegas26/proprietary/vendor/bin/rsudaemon_proxy:$(TARGET_COPY_OUT_VENDOR)/bin/rsudaemon_proxy \
     vendor/motorola/vegas26/proprietary/vendor/bin/rt5512_calibration:$(TARGET_COPY_OUT_VENDOR)/bin/rt5512_calibration \
+    vendor/motorola/vegas26/proprietary/vendor/bin/sh:$(TARGET_COPY_OUT_VENDOR)/bin/sh \
     vendor/motorola/vegas26/proprietary/vendor/bin/smartpa_nvtest:$(TARGET_COPY_OUT_VENDOR)/bin/smartpa_nvtest \
     vendor/motorola/vegas26/proprietary/vendor/bin/sns_mot_client:$(TARGET_COPY_OUT_VENDOR)/bin/sns_mot_client \
     vendor/motorola/vegas26/proprietary/vendor/bin/stp_dump3:$(TARGET_COPY_OUT_VENDOR)/bin/stp_dump3 \
     vendor/motorola/vegas26/proprietary/vendor/bin/tcmdhelp:$(TARGET_COPY_OUT_VENDOR)/bin/tcmdhelp \
+    vendor/motorola/vegas26/proprietary/vendor/bin/test:$(TARGET_COPY_OUT_VENDOR)/bin/test \
     vendor/motorola/vegas26/proprietary/vendor/bin/thermal_core:$(TARGET_COPY_OUT_VENDOR)/bin/thermal_core \
     vendor/motorola/vegas26/proprietary/vendor/bin/thermal_intf:$(TARGET_COPY_OUT_VENDOR)/bin/thermal_intf \
+    vendor/motorola/vegas26/proprietary/vendor/bin/toolbox:$(TARGET_COPY_OUT_VENDOR)/bin/toolbox \
     vendor/motorola/vegas26/proprietary/vendor/bin/touch_boost:$(TARGET_COPY_OUT_VENDOR)/bin/touch_boost \
+    vendor/motorola/vegas26/proprietary/vendor/bin/toybox_vendor:$(TARGET_COPY_OUT_VENDOR)/bin/toybox_vendor \
     vendor/motorola/vegas26/proprietary/vendor/bin/uart_launcher:$(TARGET_COPY_OUT_VENDOR)/bin/uart_launcher \
     vendor/motorola/vegas26/proprietary/vendor/bin/utag_spy:$(TARGET_COPY_OUT_VENDOR)/bin/utag_spy \
     vendor/motorola/vegas26/proprietary/vendor/bin/vendor_netconfig:$(TARGET_COPY_OUT_VENDOR)/bin/vendor_netconfig \
@@ -482,14 +492,13 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/android.hardware.usb.gadget-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb.gadget-service.mediatek.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/android.hardware.wifi.supplicant-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi.supplicant-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/android.hardware.wifi@1.0-service-lazy.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.wifi@1.0-service-lazy.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/atcid.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/atcid.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/audiocmdservice_atci.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/audiocmdservice_atci.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/bootperf.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bootperf.rc \
+    vendor/motorola/vegas26/proprietary/vendor/etc/init/boringssl_self_test.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/boringssl_self_test.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/camerahalserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/camerahalserver.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/chipinfo_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/chipinfo_init.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/com.motorola.hardware.display.panel-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.motorola.hardware.display.panel-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/com.motorola.hardware.display.touch-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/com.motorola.hardware.display.touch-service.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/dmc_core.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dmc_core.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/dms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dms-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/eara-io-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/eara-io-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/fpsgo.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fpsgo.rc \
@@ -549,7 +558,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.fdrcontrol@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.fdrcontrol@1.2-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.haptic-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.haptic-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.health.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.health.service.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.health.storage@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.health.storage@1.0-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.input@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.input@1.1-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.mtk.fm.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.mtk.fm.service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.sensorscalibrate.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.sensorscalibrate.service.rc \
@@ -571,8 +579,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/touch_boost.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/touch_boost.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/trustonic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trustonic.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.dolby.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.media.c2@1.0-service.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms@1.7-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms@1.7-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc \
@@ -1385,6 +1391,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/media_codecs_performance.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance.xml \
     vendor/motorola/vegas26/proprietary/vendor/etc/media_profiles.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles.xml \
     vendor/motorola/vegas26/proprietary/vendor/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/mkshrc:$(TARGET_COPY_OUT_VENDOR)/etc/mkshrc \
     vendor/motorola/vegas26/proprietary/vendor/etc/motorola/12m/Factory_SW_Logo.jpg:$(TARGET_COPY_OUT_VENDOR)/etc/motorola/12m/Factory_SW_Logo.jpg \
     vendor/motorola/vegas26/proprietary/vendor/etc/motorola/12m/TM655_driver_Command.ini:$(TARGET_COPY_OUT_VENDOR)/etc/motorola/12m/TM655_driver_Command.ini \
     vendor/motorola/vegas26/proprietary/vendor/etc/motorola/12m/TM655_driver_Command_77600.ini:$(TARGET_COPY_OUT_VENDOR)/etc/motorola/12m/TM655_driver_Command_77600.ini \
@@ -1637,6 +1644,21 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/security/cacerts_supl/lab/b805b58a.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/b805b58a.0 \
     vendor/motorola/vegas26/proprietary/vendor/etc/security/cacerts_supl/lab/ed7b215e.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/ed7b215e.0 \
     vendor/motorola/vegas26/proprietary/vendor/etc/security/cacerts_supl/lab/ef4b31e6.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/ef4b31e6.0 \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/plat_pub_versioned.cil:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/plat_pub_versioned.cil \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/plat_sepolicy_vers.txt:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/plat_sepolicy_vers.txt \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/precompiled_sepolicy:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/precompiled_sepolicy \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256 \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/precompiled_sepolicy.product_sepolicy_and_mapping.sha256:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/precompiled_sepolicy.product_sepolicy_and_mapping.sha256 \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256 \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/selinux_denial_metadata:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/selinux_denial_metadata \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_file_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_file_contexts \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_hwservice_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_hwservice_contexts \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_mac_permissions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_mac_permissions.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_property_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_property_contexts \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_seapp_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_seapp_contexts \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_sepolicy.cil:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_sepolicy.cil \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_service_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_service_contexts \
+    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vndservice_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vndservice_contexts \
     vendor/motorola/vegas26/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
     vendor/motorola/vegas26/proprietary/vendor/etc/simlock_template.dat:$(TARGET_COPY_OUT_VENDOR)/etc/simlock_template.dat \
     vendor/motorola/vegas26/proprietary/vendor/etc/slp_conf:$(TARGET_COPY_OUT_VENDOR)/etc/slp_conf \
@@ -1674,6 +1696,52 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/usb_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usb_audio_policy_configuration.xml \
     vendor/motorola/vegas26/proprietary/vendor/etc/vendor-apns-conf.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vendor-apns-conf.xml \
     vendor/motorola/vegas26/proprietary/vendor/etc/vhw.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vhw.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/compatibility_matrix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/compatibility_matrix.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.boot@1.2.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.cas@1.2-service-lazy.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.cas@1.2-service-lazy.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.health-service.example.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.health-service.example.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.neuralnetworks-shim-service-mtk.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.neuralnetworks-shim-service-mtk.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-service.trustonic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.security.keymint-service.trustonic.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.security.secureclock-service.trustonic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.security.secureclock-service.trustonic.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.security.sharedsecret-service.trustonic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.security.sharedsecret-service.trustonic.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.sensors-multihal.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.usb-aidl-service.mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.usb-aidl-service.mediatek.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.usb.gadget-service.mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.usb.gadget-service.mediatek.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.wifi.hostapd.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.wifi.supplicant.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/bluetooth_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/bluetooth_audio.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/com.motorola.hardware.display.panel-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/com.motorola.hardware.display.panel-service.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/com.motorola.hardware.display.touch.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/com.motorola.hardware.display.touch.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/dms-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/dms-service.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/face-default_2.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/face-default_2.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/fdrcontrol_1.2_manifest.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/fdrcontrol_1.2_manifest.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/gnss-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/gnss-default.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/gnss@2.1-service-mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/gnss@2.1-service-mediatek.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/lbs_hidl_service@1.0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/lbs_hidl_service@1.0.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/lights-mtk-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/lights-mtk-default.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/manifest_IMoto_Fingerprint.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_IMoto_Fingerprint.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/manifest_android.hardware.drm-service.widevine.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_android.hardware.drm-service.widevine.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/manifest_cameraproviderhidl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_cameraproviderhidl.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/manifest_clientapi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_clientapi.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/manifest_hwcomposer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_hwcomposer.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/manifest_media_c2_V1_1_atom_only.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_media_c2_V1_1_atom_only.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/manifest_rcs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/manifest_rcs.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/memtrack-mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/memtrack-mediatek.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/motorola.hardware.camera.imgtuner.aidl.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/motorola.hardware.camera.imgtuner.aidl.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/motorola.hardware.haptic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/motorola.hardware.haptic.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/motorola.hardware.health.service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/motorola.hardware.health.service.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/motorola.hardware.input@1.1-service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/motorola.hardware.input@1.1-service.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/motorola.hardware.mtk.fm.service.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/motorola.hardware.mtk.fm.service.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/motorola.hardware.sensors.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/motorola.hardware.sensors.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/motorola.hardware.wireless.wlc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/motorola.hardware.wireless.wlc.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/mtkgnss-batching.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mtkgnss-batching.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/mtkpower_applist-mtk-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/mtkpower_applist-mtk-default.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/power-mediatek.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/power-mediatek.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/sarwifi-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/sarwifi-default.xml \
+    vendor/motorola/vegas26/proprietary/vendor/etc/vintf/manifest/vibrator-mtk-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/vintf/manifest/vibrator-mtk-default.xml \
     vendor/motorola/vegas26/proprietary/vendor/etc/virtual-spn-conf-by-efgid1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efgid1.xml \
     vendor/motorola/vegas26/proprietary/vendor/etc/virtual-spn-conf-by-efpnn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efpnn.xml \
     vendor/motorola/vegas26/proprietary/vendor/etc/virtual-spn-conf-by-efspn.xml:$(TARGET_COPY_OUT_VENDOR)/etc/virtual-spn-conf-by-efspn.xml \
@@ -1947,6 +2015,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/lib64/hw/displaypanel.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/displaypanel.default.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/hw/fingerprint.goodix.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/fingerprint.goodix.default.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/hw/gps.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gps.default.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/hw/gralloc.default.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/gralloc.default.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/hw/hwcomposer.mtk_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/hwcomposer.mtk_common.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/hw/libMcGatekeeper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/libMcGatekeeper.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/hw/libSoftGatekeeper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/hw/libSoftGatekeeper.so \
@@ -2367,6 +2436,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libdre.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdre.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libdrm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrm.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libdynamiclog.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdynamiclog.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/libeffects.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libeffects.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libeffectsconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libeffectsconfig.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libext_tflite_c.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libext_tflite_c.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libfft_vendor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfft_vendor.so \
@@ -2427,6 +2497,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libmml.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmml.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libmmprofile.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmmprofile.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libmnetlink_v104.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmnetlink_v104.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/libmnl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmnl.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libmotohid.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmotohid.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libmotoisphidlclient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmotoisphidlclient.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libmpbase.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmpbase.so \
@@ -2511,9 +2582,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libratconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libratconfig.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/librcs_interface.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librcs_interface.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/librcs_volte_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librcs_volte_core.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/libreference-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libreference-ril.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libremosaic_wrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libremosaic_wrapper.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libremosaiclib.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libremosaiclib.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/librgbwlightsensor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librgbwlightsensor.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/libril.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libril.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/librilfusion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librilfusion.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/librilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librilutils.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/librpc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librpc.so \
@@ -2573,6 +2646,8 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/lib64/libwvaidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwvaidl.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/ls_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/ls_client.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/ls_nq_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/ls_nq_client.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/mediacas/libclearkeycasplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediacas/libclearkeycasplugin.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/mediadrm/libdrmclearkeyplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediadrm/libdrmclearkeyplugin.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/mediadrm/libmockdrmcryptoplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mediadrm/libmockdrmcryptoplugin.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/motorola.hardware.camera.imgtuner.aidl-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/motorola.hardware.camera.imgtuner.aidl-V1-ndk.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/motorola.hardware.fdrcontrol@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/motorola.hardware.fdrcontrol@1.0.so \
@@ -2835,10 +2910,18 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/lib64/shared-file-region-aidl-cpp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/shared-file-region-aidl-cpp.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libaudiopreprocessing.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libaudiopreprocessing.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libaudiopreprocessing_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libaudiopreprocessing_mtk.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libbundlewrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libbundlewrapper.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libdlbvol.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libdlbvol.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libdownmix.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libdownmix.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libdynproc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libdynproc.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libeffectproxy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libeffectproxy.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libhapticgenerator.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libhapticgenerator.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libldnhncr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libldnhncr.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libreverbwrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libreverbwrapper.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libspatializer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libspatializer.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libswdap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libswdap.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libswgamedap.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libswgamedap.so \
+    vendor/motorola/vegas26/proprietary/vendor/lib64/soundfx/libvisualizer.so:$(TARGET_COPY_OUT_VENDOR)/lib64/soundfx/libvisualizer.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.aac.hardware.richtap.vibrator-V1-ndk.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/vendor.awinic.hardware.tiktap.vibrator-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.awinic.hardware.tiktap.vibrator-V1-ndk.so \
     vendor/motorola/vegas26/proprietary/vendor/lib64/vendor.dolby.dms-V1-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.dolby.dms-V1-ndk.so \
@@ -2968,7 +3051,12 @@ PRODUCT_PACKAGES += \
     com.fingerprints.extension \
     com.motorola.camera.extensions \
     com.motorola.motosignature \
-    mediatek-ims-base
+    mediatek-ims-base \
+    atcid.rc \
+    dmc_core.rc \
+    motorola.hardware.health.storage@1.0-service.rc \
+    vendor.mediatek.hardware.mmagent@1.1-service.rc \
+    vendor.mediatek.hardware.mms@1.7-service.rc
 
 PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_graphics_allocator@4_0-service-mediatek \
@@ -3151,7 +3239,6 @@ PRODUCT_PACKAGES += \
     vendor_lib64_liblpcnr_so \
     vendor_lib64_libmmagent_so \
     vendor_lib64_libmmlpqImpl_so \
-    vendor_lib64_libmnl_so \
     vendor_lib64_libmsnr_so \
     vendor_lib64_libmtk_drvb_so \
     vendor_lib64_libmtkcam_atmseventmgr_so \
@@ -3249,58 +3336,12 @@ PRODUCT_BOOT_JARS += \
     system_ext:mediatek-ims-base
 
 PRODUCT_PACKAGES += \
-    manifest_dn.xml_odm_prebuilt \
-    manifest_n.xml_odm_prebuilt \
-    android.hardware.boot@1.2.xml_vendor_prebuilt \
-    android.hardware.cas@1.2-service-lazy.xml_vendor_prebuilt \
-    android.hardware.drm-service.clearkey.xml_vendor_prebuilt \
-    android.hardware.health-service.example.xml_vendor_prebuilt \
-    android.hardware.neuralnetworks-shim-service-mtk.xml_vendor_prebuilt \
-    android.hardware.security.keymint-service.trustonic.xml_vendor_prebuilt \
-    android.hardware.security.secureclock-service.trustonic.xml_vendor_prebuilt \
-    android.hardware.security.sharedsecret-service.trustonic.xml_vendor_prebuilt \
-    android.hardware.sensors-multihal.xml_vendor_prebuilt \
-    android.hardware.usb-aidl-service.mediatek.xml_vendor_prebuilt \
-    android.hardware.usb.gadget-service.mediatek.xml_vendor_prebuilt \
-    android.hardware.wifi.hostapd.xml_vendor_prebuilt \
-    android.hardware.wifi.supplicant.xml_vendor_prebuilt \
-    android.hardware.wifi@1.0-service.xml_vendor_prebuilt \
-    bluetooth_audio.xml_vendor_prebuilt \
-    com.motorola.hardware.display.panel-service.xml_vendor_prebuilt \
-    com.motorola.hardware.display.touch.xml_vendor_prebuilt \
-    dms-service.xml_vendor_prebuilt \
-    face-default_2.xml_vendor_prebuilt \
-    fdrcontrol_1.2_manifest.xml_vendor_prebuilt \
-    gnss-default.xml_vendor_prebuilt \
-    gnss@2.1-service-mediatek.xml_vendor_prebuilt \
-    lbs_hidl_service@1.0.xml_vendor_prebuilt \
-    lights-mtk-default.xml_vendor_prebuilt \
-    manifest_IMoto_Fingerprint.xml_vendor_prebuilt \
-    manifest_android.hardware.drm-service.widevine.xml_vendor_prebuilt \
-    manifest_cameraproviderhidl.xml_vendor_prebuilt \
-    manifest_clientapi.xml_vendor_prebuilt \
-    manifest_hwcomposer.xml_vendor_prebuilt \
-    manifest_media_c2_V1_1_atom_only.xml_vendor_prebuilt \
-    manifest_rcs.xml_vendor_prebuilt \
-    memtrack-mediatek.xml_vendor_prebuilt \
-    motorola.hardware.camera.imgtuner.aidl.xml_vendor_prebuilt \
-    motorola.hardware.haptic.xml_vendor_prebuilt \
-    motorola.hardware.health.service.xml_vendor_prebuilt \
-    motorola.hardware.input@1.1-service.xml_vendor_prebuilt \
-    motorola.hardware.mtk.fm.service.xml_vendor_prebuilt \
-    motorola.hardware.sensors.xml_vendor_prebuilt \
-    motorola.hardware.wireless.wlc.xml_vendor_prebuilt \
-    mtkgnss-batching.xml_vendor_prebuilt \
-    mtkpower_applist-mtk-default.xml_vendor_prebuilt \
-    power-mediatek.xml_vendor_prebuilt \
-    sarwifi-default.xml_vendor_prebuilt \
-    vibrator-mtk-default.xml_vendor_prebuilt \
-    FrameworkResOverlay.apk_vendor_prebuilt \
-    FrameworkResOverlayExt.apk_vendor_prebuilt \
-    MotoFrameworkResOverlayDeviceConfigOrlando.apk_vendor_prebuilt \
-    MotoFrameworkResOverlayHWDualSim.apk_vendor_prebuilt \
-    MtkSettingsResOverlay.apk_vendor_prebuilt \
-    SettingsProviderResOverlay.apk_vendor_prebuilt \
-    WifiResMainlineOverlay.apk_vendor_prebuilt \
-    WifiResOverlay.apk_vendor_prebuilt \
-    framework-res__auto_generated_rro_vendor.apk_vendor_prebuilt
+    FrameworkResOverlay_vendor_overlay \
+    FrameworkResOverlayExt_vendor_overlay \
+    MotoFrameworkResOverlayDeviceConfigOrlando_vendor_overlay \
+    MotoFrameworkResOverlayHWDualSim_vendor_overlay \
+    MtkSettingsResOverlay_vendor_overlay \
+    SettingsProviderResOverlay_vendor_overlay \
+    WifiResMainlineOverlay_vendor_overlay \
+    WifiResOverlay_vendor_overlay \
+    framework-res__auto_generated_rro_vendor_vendor_overlay

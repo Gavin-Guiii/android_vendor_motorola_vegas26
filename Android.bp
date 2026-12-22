@@ -151,6 +151,51 @@ dex_import {
     use_generic_config: true,
 }
 
+prebuilt_etc {
+    name: "atcid.rc",
+    owner: "motorola",
+    src: "proprietary/vendor/etc/init/atcid.rc",
+    filename_from_src: true,
+    sub_dir: "init",
+    soc_specific: true,
+}
+
+prebuilt_etc {
+    name: "dmc_core.rc",
+    owner: "motorola",
+    src: "proprietary/vendor/etc/init/dmc_core.rc",
+    filename_from_src: true,
+    sub_dir: "init",
+    soc_specific: true,
+}
+
+prebuilt_etc {
+    name: "motorola.hardware.health.storage@1.0-service.rc",
+    owner: "motorola",
+    src: "proprietary/vendor/etc/init/motorola.hardware.health.storage@1.0-service.rc",
+    filename_from_src: true,
+    sub_dir: "init",
+    soc_specific: true,
+}
+
+prebuilt_etc {
+    name: "vendor.mediatek.hardware.mmagent@1.1-service.rc",
+    owner: "motorola",
+    src: "proprietary/vendor/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc",
+    filename_from_src: true,
+    sub_dir: "init",
+    soc_specific: true,
+}
+
+prebuilt_etc {
+    name: "vendor.mediatek.hardware.mms@1.7-service.rc",
+    owner: "motorola",
+    src: "proprietary/vendor/etc/init/vendor.mediatek.hardware.mms@1.7-service.rc",
+    filename_from_src: true,
+    sub_dir: "init",
+    soc_specific: true,
+}
+
 install_symlink {
     name: "vendor_bin_hw_android_hardware_graphics_allocator@4_0-service-mediatek",
     soc_specific: true,
@@ -1412,13 +1457,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "vendor_lib64_libmnl_so",
-    soc_specific: true,
-    installed_location: "lib64/libmnl.so",
-    symlink_target: "/vendor/lib64/mt6835/libmnl.so",
-}
-
-install_symlink {
     name: "vendor_lib64_libmsnr_so",
     soc_specific: true,
     installed_location: "lib64/libmsnr.so",
@@ -2062,422 +2100,8 @@ install_symlink {
     symlink_target: "/vendor/lib64/mtkcam/mt6835/libmtkcam_streaminfo_plugin-p1stt.so",
 }
 
-prebuilt_etc_xml {
-    name: "manifest_dn.xml_odm_prebuilt",
-    owner: "motorola",
-    src: "proprietary/odm/etc/vintf/manifest_dn.xml",
-    filename: "manifest_dn.xml",
-    relative_install_path: "vintf",
-    device_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_n.xml_odm_prebuilt",
-    owner: "motorola",
-    src: "proprietary/odm/etc/vintf/manifest_n.xml",
-    filename: "manifest_n.xml",
-    relative_install_path: "vintf",
-    device_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.boot@1.2.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml",
-    filename: "android.hardware.boot@1.2.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.cas@1.2-service-lazy.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.cas@1.2-service-lazy.xml",
-    filename: "android.hardware.cas@1.2-service-lazy.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.drm-service.clearkey.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.drm-service.clearkey.xml",
-    filename: "android.hardware.drm-service.clearkey.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.health-service.example.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.health-service.example.xml",
-    filename: "android.hardware.health-service.example.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.neuralnetworks-shim-service-mtk.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.neuralnetworks-shim-service-mtk.xml",
-    filename: "android.hardware.neuralnetworks-shim-service-mtk.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.security.keymint-service.trustonic.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-service.trustonic.xml",
-    filename: "android.hardware.security.keymint-service.trustonic.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.security.secureclock-service.trustonic.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.security.secureclock-service.trustonic.xml",
-    filename: "android.hardware.security.secureclock-service.trustonic.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.security.sharedsecret-service.trustonic.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.security.sharedsecret-service.trustonic.xml",
-    filename: "android.hardware.security.sharedsecret-service.trustonic.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.sensors-multihal.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.sensors-multihal.xml",
-    filename: "android.hardware.sensors-multihal.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.usb-aidl-service.mediatek.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.usb-aidl-service.mediatek.xml",
-    filename: "android.hardware.usb-aidl-service.mediatek.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.usb.gadget-service.mediatek.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.usb.gadget-service.mediatek.xml",
-    filename: "android.hardware.usb.gadget-service.mediatek.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.wifi.hostapd.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml",
-    filename: "android.hardware.wifi.hostapd.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.wifi.supplicant.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml",
-    filename: "android.hardware.wifi.supplicant.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.wifi@1.0-service.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml",
-    filename: "android.hardware.wifi@1.0-service.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "bluetooth_audio.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/bluetooth_audio.xml",
-    filename: "bluetooth_audio.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "com.motorola.hardware.display.panel-service.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/com.motorola.hardware.display.panel-service.xml",
-    filename: "com.motorola.hardware.display.panel-service.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "com.motorola.hardware.display.touch.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/com.motorola.hardware.display.touch.xml",
-    filename: "com.motorola.hardware.display.touch.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "dms-service.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/dms-service.xml",
-    filename: "dms-service.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "face-default_2.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/face-default_2.xml",
-    filename: "face-default_2.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "fdrcontrol_1.2_manifest.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/fdrcontrol_1.2_manifest.xml",
-    filename: "fdrcontrol_1.2_manifest.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "gnss-default.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/gnss-default.xml",
-    filename: "gnss-default.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "gnss@2.1-service-mediatek.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/gnss@2.1-service-mediatek.xml",
-    filename: "gnss@2.1-service-mediatek.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "lbs_hidl_service@1.0.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/lbs_hidl_service@1.0.xml",
-    filename: "lbs_hidl_service@1.0.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "lights-mtk-default.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/lights-mtk-default.xml",
-    filename: "lights-mtk-default.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_IMoto_Fingerprint.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/manifest_IMoto_Fingerprint.xml",
-    filename: "manifest_IMoto_Fingerprint.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_android.hardware.drm-service.widevine.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/manifest_android.hardware.drm-service.widevine.xml",
-    filename: "manifest_android.hardware.drm-service.widevine.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_cameraproviderhidl.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/manifest_cameraproviderhidl.xml",
-    filename: "manifest_cameraproviderhidl.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_clientapi.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/manifest_clientapi.xml",
-    filename: "manifest_clientapi.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_hwcomposer.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/manifest_hwcomposer.xml",
-    filename: "manifest_hwcomposer.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_media_c2_V1_1_atom_only.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/manifest_media_c2_V1_1_atom_only.xml",
-    filename: "manifest_media_c2_V1_1_atom_only.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "manifest_rcs.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/manifest_rcs.xml",
-    filename: "manifest_rcs.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "memtrack-mediatek.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/memtrack-mediatek.xml",
-    filename: "memtrack-mediatek.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "motorola.hardware.camera.imgtuner.aidl.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/motorola.hardware.camera.imgtuner.aidl.xml",
-    filename: "motorola.hardware.camera.imgtuner.aidl.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "motorola.hardware.haptic.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/motorola.hardware.haptic.xml",
-    filename: "motorola.hardware.haptic.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "motorola.hardware.health.service.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/motorola.hardware.health.service.xml",
-    filename: "motorola.hardware.health.service.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "motorola.hardware.input@1.1-service.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/motorola.hardware.input@1.1-service.xml",
-    filename: "motorola.hardware.input@1.1-service.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "motorola.hardware.mtk.fm.service.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/motorola.hardware.mtk.fm.service.xml",
-    filename: "motorola.hardware.mtk.fm.service.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "motorola.hardware.sensors.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/motorola.hardware.sensors.xml",
-    filename: "motorola.hardware.sensors.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "motorola.hardware.wireless.wlc.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/motorola.hardware.wireless.wlc.xml",
-    filename: "motorola.hardware.wireless.wlc.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "mtkgnss-batching.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/mtkgnss-batching.xml",
-    filename: "mtkgnss-batching.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "mtkpower_applist-mtk-default.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/mtkpower_applist-mtk-default.xml",
-    filename: "mtkpower_applist-mtk-default.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "power-mediatek.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/power-mediatek.xml",
-    filename: "power-mediatek.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "sarwifi-default.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/sarwifi-default.xml",
-    filename: "sarwifi-default.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "vibrator-mtk-default.xml_vendor_prebuilt",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/vibrator-mtk-default.xml",
-    filename: "vibrator-mtk-default.xml",
-    relative_install_path: "vintf/manifest",
-    soc_specific: true,
-}
-
 prebuilt_overlay {
-    name: "FrameworkResOverlay.apk_vendor_prebuilt",
+    name: "FrameworkResOverlay_vendor_overlay",
     owner: "motorola",
     src: "proprietary/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk",
     filename: "FrameworkResOverlay.apk",
@@ -2486,7 +2110,7 @@ prebuilt_overlay {
 }
 
 prebuilt_overlay {
-    name: "FrameworkResOverlayExt.apk_vendor_prebuilt",
+    name: "FrameworkResOverlayExt_vendor_overlay",
     owner: "motorola",
     src: "proprietary/vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk",
     filename: "FrameworkResOverlayExt.apk",
@@ -2495,7 +2119,7 @@ prebuilt_overlay {
 }
 
 prebuilt_overlay {
-    name: "MotoFrameworkResOverlayDeviceConfigOrlando.apk_vendor_prebuilt",
+    name: "MotoFrameworkResOverlayDeviceConfigOrlando_vendor_overlay",
     owner: "motorola",
     src: "proprietary/vendor/overlay/MotoFrameworkResOverlayDeviceConfigOrlando.apk",
     filename: "MotoFrameworkResOverlayDeviceConfigOrlando.apk",
@@ -2503,7 +2127,7 @@ prebuilt_overlay {
 }
 
 prebuilt_overlay {
-    name: "MotoFrameworkResOverlayHWDualSim.apk_vendor_prebuilt",
+    name: "MotoFrameworkResOverlayHWDualSim_vendor_overlay",
     owner: "motorola",
     src: "proprietary/vendor/overlay/MotoFrameworkResOverlayHWDualSim.apk",
     filename: "MotoFrameworkResOverlayHWDualSim.apk",
@@ -2511,7 +2135,7 @@ prebuilt_overlay {
 }
 
 prebuilt_overlay {
-    name: "MtkSettingsResOverlay.apk_vendor_prebuilt",
+    name: "MtkSettingsResOverlay_vendor_overlay",
     owner: "motorola",
     src: "proprietary/vendor/overlay/MtkSettingsResOverlay/MtkSettingsResOverlay.apk",
     filename: "MtkSettingsResOverlay.apk",
@@ -2520,7 +2144,7 @@ prebuilt_overlay {
 }
 
 prebuilt_overlay {
-    name: "SettingsProviderResOverlay.apk_vendor_prebuilt",
+    name: "SettingsProviderResOverlay_vendor_overlay",
     owner: "motorola",
     src: "proprietary/vendor/overlay/SettingsProviderResOverlay/SettingsProviderResOverlay.apk",
     filename: "SettingsProviderResOverlay.apk",
@@ -2529,7 +2153,7 @@ prebuilt_overlay {
 }
 
 prebuilt_overlay {
-    name: "WifiResMainlineOverlay.apk_vendor_prebuilt",
+    name: "WifiResMainlineOverlay_vendor_overlay",
     owner: "motorola",
     src: "proprietary/vendor/overlay/WifiResMainlineOverlay/WifiResMainlineOverlay.apk",
     filename: "WifiResMainlineOverlay.apk",
@@ -2538,7 +2162,7 @@ prebuilt_overlay {
 }
 
 prebuilt_overlay {
-    name: "WifiResOverlay.apk_vendor_prebuilt",
+    name: "WifiResOverlay_vendor_overlay",
     owner: "motorola",
     src: "proprietary/vendor/overlay/WifiResOverlay/WifiResOverlay.apk",
     filename: "WifiResOverlay.apk",
@@ -2547,7 +2171,7 @@ prebuilt_overlay {
 }
 
 prebuilt_overlay {
-    name: "framework-res__auto_generated_rro_vendor.apk_vendor_prebuilt",
+    name: "framework-res__auto_generated_rro_vendor_vendor_overlay",
     owner: "motorola",
     src: "proprietary/vendor/overlay/framework-res__auto_generated_rro_vendor.apk",
     filename: "framework-res__auto_generated_rro_vendor.apk",

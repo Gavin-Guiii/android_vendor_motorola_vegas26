@@ -11,3 +11,56 @@ android_app_import {
         enabled: false,
     },
 }
+
+// Keeps Android 17 libraries out of /vendor/lib64. The stock blobs are built
+// for Android 13 and get these from the VNDK 33 APEX. The linker looks in
+// /vendor/lib64 first, so a newer copy there would be used instead.
+// Also drops AOSP vendor modules that stock doesn't have.
+prebuilt_etc {
+    name: "vegas26_vendor_overrides",
+    src: "vendor_overrides.txt",
+    soc_specific: true,
+    overrides: [
+        "android.hidl.memory.token@1.0.vendor",
+        "android.hidl.memory@1.0-impl.vendor",
+        "android.hidl.memory@1.0.vendor",
+        "android.system.suspend-V1-ndk.vendor",
+        "libaconfig_storage_read_api_cc.vendor",
+        "libaudioutils.vendor",
+        "libbase.vendor",
+        "libbinder.vendor",
+        "libc++.vendor",
+        "libcrypto.vendor",
+        "libcutils.vendor",
+        "libhardware_legacy.vendor",
+        "libhidlbase.vendor",
+        "libhidlmemory.vendor",
+        "libmedia_helper.vendor",
+        "libprotobuf-cpp-full.vendor",
+        "libprotobuf-cpp-lite.vendor",
+        "libspeexresampler.vendor",
+        "libstagefright_foundation.vendor",
+        "libtinyxml2.vendor",
+        "libutils.vendor",
+        "libvibratorutils.vendor",
+        "libz.vendor",
+        "server_configurable_flags.vendor",
+
+        "android.hardware.cas@1.2-service",
+        "filterPowerSupplyEvents.o",
+        "rild",
+
+        // The stock policy files are used
+        "selinux_policy_odm",
+        "selinux_policy_vendor",
+    ],
+}
+
+// Modem files in the mcf_ota partition, used by ccci_mdinit. The target is not
+// a file of this repo, so proprietary-files.txt can't list the link.
+install_symlink {
+    name: "vendor_etc_mdota",
+    soc_specific: true,
+    installed_location: "etc/mdota",
+    symlink_target: "/mnt/vendor/mdota",
+}
