@@ -1,0 +1,69 @@
+// Android 13 (VNDK 33) libraries from AOSP's prebuilts/vndk/v33, renamed. Used by
+// blobs that need the old class layouts, see OLD_LIBS in extract-files.py. More of
+// them are in hardware/lineage/compat.
+
+cc_prebuilt_library_shared {
+    name: "libcodec2-v33",
+    srcs: ["libcodec2-v33.so"],
+    shared_libs: [
+        "libc++",
+    ],
+    strip: {
+        none: true,
+    },
+    compile_multilib: "64",
+    vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgatekeeper-v33",
+    srcs: ["libgatekeeper-v33.so"],
+    shared_libs: [
+        "libc++",
+    ],
+    strip: {
+        none: true,
+    },
+    compile_multilib: "64",
+    vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libjsoncpp-v33",
+    srcs: ["libjsoncpp-v33.so"],
+    shared_libs: [
+        "libc++",
+    ],
+    strip: {
+        none: true,
+    },
+    compile_multilib: "64",
+    vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libstagefright_bufferqueue_helper-v33",
+    srcs: ["libstagefright_bufferqueue_helper-v33.so"],
+    shared_libs: [
+        "android.hardware.graphics.bufferqueue@1.0",
+        "android.hardware.graphics.bufferqueue@2.0",
+        "android.hidl.token@1.0-utils",
+        "libEGL",
+        "libbase",
+        "libc++",
+        "libcutils",
+        "libhidlbase",
+        "libhidlmemory",
+        "liblog",
+        "libnativewindow",
+        "libstagefright_foundation-v33",
+        "libui-v34",
+        "libutils",
+        "libvndksupport",
+    ],
+    strip: {
+        none: true,
+    },
+    compile_multilib: "64",
+    vendor: true,
+}

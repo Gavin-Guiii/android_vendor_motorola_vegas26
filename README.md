@@ -8,11 +8,15 @@ These files belong to Motorola, MediaTek and Google.
 |---|---|
 | `proprietary/` | files extracted from the stock firmware |
 | `Android.bp`, `Android.mk`, `*.mk` | generated build files, don't edit |
-| `extra/` | files that aren't in the stock firmware as is: newer Google eSIM LPA (EuiccGoogle), permission files. Maintained by hand |
-| `images/vendor.img` | stock vendor partition (Android 13, VNDK 33), until the vendor partition is built from `proprietary/` |
+| `extra/` | maintained by hand: newer Google eSIM LPA (EuiccGoogle), permission files, a link for the modem files |
+| `extra/vndk33/` | Android 13 libraries from AOSP's `prebuilts/vndk/v33` for blobs that don't work with the current ones |
 
-Everything except `extra/`, `images/` and this file is regenerated from the
-stock firmware zip by the scripts in the device tree:
+The vendor partition is built from these files and AOSP, there is no stock
+`vendor.img`. Some blobs are changed or renamed (`-mtk`, `-v33`); the reasons are
+in `extract-files.py` in the device tree.
+
+Everything except `extra/` and this file is regenerated from the stock firmware
+zip:
 
 ```
 cd device/motorola/vegas26
@@ -20,5 +24,5 @@ cd device/motorola/vegas26
 ./setup-makefiles.py                      # only generate the build files
 ```
 
-`images/vendor.img` and `MotCamera5.apk` are larger than 100 MB and are
-stored with Git LFS. Clone with LFS (`repo init --git-lfs`).
+`MotCamera5.apk` is larger than 100 MB and is stored with Git LFS. Clone with LFS
+(`repo init --git-lfs`).
