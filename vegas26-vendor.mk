@@ -360,7 +360,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/memtrack-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memtrack-mediatek.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.camera.imgtuner.aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.camera.imgtuner.aidl-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.haptic-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.haptic-service.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.health.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.health.service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.input@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.input@1.1-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.mtk.fm.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.mtk.fm.service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.sensorscalibrate.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.sensorscalibrate.service.rc \
@@ -2201,7 +2200,6 @@ PRODUCT_PACKAGES += \
     ls_nq_client \
     motorola.hardware.camera.imgtuner.aidl-V1-ndk \
     motorola.hardware.haptic-V2-ndk \
-    motorola.hardware.health.aidl-V1-ndk \
     motorola.hardware.health.storage@1.0 \
     motorola.hardware.input@1.0 \
     motorola.hardware.input@1.1 \
@@ -2608,7 +2606,6 @@ PRODUCT_PACKAGES += \
     memtrack-mediatek.xml \
     motorola.hardware.camera.imgtuner.aidl.xml \
     motorola.hardware.haptic.xml \
-    motorola.hardware.health.service.xml \
     motorola.hardware.input@1.1-service.xml \
     motorola.hardware.mtk.fm.service.xml \
     motorola.hardware.sensors.xml \
@@ -2668,7 +2665,6 @@ PRODUCT_PACKAGES += \
     hostapd_vendor \
     motorola.hardware.camera.imgtuner.aidl-service \
     motorola.hardware.haptic-service \
-    motorola.hardware.health-service \
     motorola.hardware.health.storage@1.0-service \
     motorola.hardware.input@1.1-service \
     motorola.hardware.mtk.fm-service \

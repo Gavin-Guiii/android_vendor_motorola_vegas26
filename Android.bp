@@ -16939,31 +16939,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "motorola.hardware.health.aidl-V1-ndk",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/motorola.hardware.health.aidl-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "motorola.hardware.health.storage@1.0",
     owner: "motorola",
     strip: {
@@ -29051,15 +29026,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "motorola.hardware.health.service.xml",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/motorola.hardware.health.service.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "motorola.hardware.input@1.1-service.xml",
     owner: "motorola",
     src: "proprietary/vendor/etc/vintf/manifest/motorola.hardware.input@1.1-service.xml",
@@ -30691,40 +30657,6 @@ cc_prebuilt_binary {
                 "libbase",
                 "libhardware",
                 "motorola.hardware.haptic-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "motorola.hardware.health-service",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/motorola.hardware.health-service",
-            ],
-            shared_libs: [
-                "libbase_shim",
-                "libbase",
-                "libutils",
-                "libbinder",
-                "liblog",
-                "libbinder_ndk",
-                "libcutils",
-                "motorola.hardware.health.aidl-V1-ndk",
-                "android.hardware.health-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
