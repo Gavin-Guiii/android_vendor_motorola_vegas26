@@ -1582,6 +1582,10 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     APUWareApusysAidlServer \
     APUWareUtilsServer \
+    android.hardware.audio.common@7.0-util-v33 \
+    android.hardware.audio.common@7.1-util-v33 \
+    android.hardware.audio@7.0-util-v33 \
+    android.hardware.audio@7.1-util-v33 \
     android.hardware.bluetooth.audio-v33 \
     android.hardware.graphics.composer@2.1-resources-v33 \
     android.hardware.graphics.composer@2.2-resources-v33 \
