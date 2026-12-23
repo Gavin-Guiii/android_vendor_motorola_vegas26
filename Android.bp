@@ -16914,93 +16914,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "motorola.hardware.fdrcontrol@1.0",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/motorola.hardware.fdrcontrol@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "motorola.hardware.fdrcontrol@1.1",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/motorola.hardware.fdrcontrol@1.1.so",
-            ],
-            shared_libs: [
-                "motorola.hardware.fdrcontrol@1.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "motorola.hardware.fdrcontrol@1.2",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/motorola.hardware.fdrcontrol@1.2.so",
-            ],
-            shared_libs: [
-                "motorola.hardware.fdrcontrol@1.0",
-                "motorola.hardware.fdrcontrol@1.1",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "motorola.hardware.haptic-V2-ndk",
     owner: "motorola",
     strip: {
@@ -29012,15 +28925,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "fdrcontrol_1.2_manifest.xml",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/fdrcontrol_1.2_manifest.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "gnss-default-mtk.xml",
     owner: "motorola",
     src: "proprietary/vendor/etc/vintf/manifest/gnss-default-mtk.xml",
@@ -30755,39 +30659,6 @@ cc_prebuilt_binary {
                 "libcutils",
                 "libziparchive",
                 "motorola.hardware.camera.imgtuner.aidl-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "motorola.hardware.fdrcontrol@1.2-service",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/motorola.hardware.fdrcontrol@1.2-service",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libbase",
-                "motorola.hardware.fdrcontrol@1.0",
-                "motorola.hardware.fdrcontrol@1.1",
-                "motorola.hardware.fdrcontrol@1.2",
                 "libc++",
                 "libc",
                 "libm",
@@ -32862,13 +32733,6 @@ install_symlink {
 }
 
 install_symlink {
-    name: "vendor_bin_fdrcontrol",
-    soc_specific: true,
-    installed_location: "bin/fdrcontrol",
-    symlink_target: "/vendor/bin/motobox",
-}
-
-install_symlink {
     name: "vendor_bin_fotacontrol",
     soc_specific: true,
     installed_location: "bin/fotacontrol",
@@ -32879,13 +32743,6 @@ install_symlink {
     name: "vendor_bin_getconfig",
     soc_specific: true,
     installed_location: "bin/getconfig",
-    symlink_target: "/vendor/bin/motobox",
-}
-
-install_symlink {
-    name: "vendor_bin_masterclear",
-    soc_specific: true,
-    installed_location: "bin/masterclear",
     symlink_target: "/vendor/bin/motobox",
 }
 

@@ -359,7 +359,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/lights-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lights-mtk-default.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/memtrack-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memtrack-mediatek.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.camera.imgtuner.aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.camera.imgtuner.aidl-service.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.fdrcontrol@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.fdrcontrol@1.2-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.haptic-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.haptic-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.health.service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.health.service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/motorola.hardware.input@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/motorola.hardware.input@1.1-service.rc \
@@ -2201,9 +2200,6 @@ PRODUCT_PACKAGES += \
     libwvaidl \
     ls_nq_client \
     motorola.hardware.camera.imgtuner.aidl-V1-ndk \
-    motorola.hardware.fdrcontrol@1.0 \
-    motorola.hardware.fdrcontrol@1.1 \
-    motorola.hardware.fdrcontrol@1.2 \
     motorola.hardware.haptic-V2-ndk \
     motorola.hardware.health.aidl-V1-ndk \
     motorola.hardware.health.storage@1.0 \
@@ -2598,7 +2594,6 @@ PRODUCT_PACKAGES += \
     com.motorola.hardware.display.touch.xml \
     dms-service.xml \
     face-default_2.xml \
-    fdrcontrol_1.2_manifest.xml \
     gnss-default-mtk.xml \
     gnss@2.1-service-mediatek.xml \
     lbs_hidl_service@1.0.xml \
@@ -2672,7 +2667,6 @@ PRODUCT_PACKAGES += \
     com.motorola.hardware.display.touch-service \
     hostapd_vendor \
     motorola.hardware.camera.imgtuner.aidl-service \
-    motorola.hardware.fdrcontrol@1.2-service \
     motorola.hardware.haptic-service \
     motorola.hardware.health-service \
     motorola.hardware.health.storage@1.0-service \
@@ -2752,10 +2746,8 @@ PRODUCT_PACKAGES += \
     vendor_bin_hw_camerahalserver \
     vendor_bin_bootloaderlog \
     vendor_bin_expat \
-    vendor_bin_fdrcontrol \
     vendor_bin_fotacontrol \
     vendor_bin_getconfig \
-    vendor_bin_masterclear \
     vendor_bin_poweroffcontrol \
     vendor_bin_ptf \
     vendor_bin_setconfig \
