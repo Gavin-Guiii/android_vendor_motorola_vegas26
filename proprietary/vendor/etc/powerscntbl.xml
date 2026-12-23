@@ -179,7 +179,6 @@
         <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
         <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="20"></data>
         <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="5"></data>
-        <data cmd="PERF_RES_NET_BT_AUDIO_LOW_LATENCY" param1="1"></data>
         <data cmd="PERF_RES_SCHED_PREFER_IDLE_PER_TASK" param1="1"></data>
         <data cmd="PERF_RES_FPS_FBT_RESET_TASKMASK_BY_PID" param1="1"></data>
     </scenario>

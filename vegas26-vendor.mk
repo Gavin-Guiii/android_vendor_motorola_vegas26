@@ -1586,7 +1586,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.common@7.1-util-v33 \
     android.hardware.audio@7.0-util-v33 \
     android.hardware.audio@7.1-util-v33 \
-    android.hardware.bluetooth.audio-v33 \
     android.hardware.graphics.composer@2.1-resources-v33 \
     android.hardware.graphics.composer@2.2-resources-v33 \
     android.hardware.power-service-mediatek \
@@ -1614,7 +1613,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss@2.1-impl-mediatek \
     android.hardware.sensors@2.X-subhal-mediatek \
     android.hardware.thermal@2.0-impl \
-    audio.bluetooth.mt6835 \
     audio.primary.mediatek \
     audio.r_submix.mediatek \
     displaypanel.default \
@@ -1640,8 +1638,6 @@ PRODUCT_PACKAGES += \
     sensors.mediatek.V2.0 \
     sound_trigger.primary.default \
     thermal_hal \
-    vendor.mediatek.hardware.bluetooth.audio@2.1-impl \
-    vendor.mediatek.hardware.bluetooth.audio@2.2-impl \
     vendor.mediatek.hardware.mms@1.7-impl \
     vendor.mediatek.hardware.mtkpower@1.2-impl \
     vendor.mediatek.hardware.nvram@1.1-impl \
@@ -1972,9 +1968,6 @@ PRODUCT_PACKAGES += \
     libawinic_mtk_aurisys \
     libbessound_hd_mtk_vendor \
     libblisrc32_vendor \
-    libbluetooth_audio_session_aidl-v33 \
-    libbluetooth_audio_session_aidl_mediatek \
-    libbluetooth_audio_session_mediatek \
     libbluetooth_hw_test \
     libbluetooth_mtk \
     libbluetooth_mtk_pure \
@@ -2473,8 +2466,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.audio@6.1 \
     vendor.mediatek.hardware.audio@7.1 \
     vendor.mediatek.hardware.audio@8.1 \
-    vendor.mediatek.hardware.bluetooth.audio-V1-ndk_vendor \
-    vendor.mediatek.hardware.bluetooth.audio-impl \
+    vendor.mediatek.hardware.bluetooth.audio-V1-ndk \
     vendor.mediatek.hardware.bluetooth.audio@2.1 \
     vendor.mediatek.hardware.bluetooth.audio@2.2 \
     vendor.mediatek.hardware.camera.atms@1.0 \
@@ -2591,7 +2583,6 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi.hostapd-mtk.xml \
     android.hardware.wifi.supplicant-mtk.xml \
     android.hardware.wifi@1.0-service.xml \
-    bluetooth_audio-mtk.xml \
     com.motorola.hardware.display.panel-service.xml \
     com.motorola.hardware.display.touch.xml \
     dms-service.xml \
