@@ -279,7 +279,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
     vendor/motorola/vegas26/proprietary/vendor/etc/hdrcfg.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/hdrcfg.cfg \
     vendor/motorola/vegas26/proprietary/vendor/etc/init.insmod.mt6835.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt6835.cfg \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/EEReport.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/EEReport.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/android.hardware.audio.service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service.mediatek.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/android.hardware.biometrics.face-service.face.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.face-service.face.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-goodixservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.fingerprint@2.1-goodixservice.rc \
@@ -313,7 +312,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/fuelgauged_nvram_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fuelgauged_nvram_init.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/gbe.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/gbe.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/hostapd.android.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hostapd.android.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/hw/apanic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/apanic.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/hw/factory_init.connectivity.common.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/factory_init.connectivity.common.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/hw/factory_init.connectivity.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/factory_init.connectivity.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/hw/factory_init.project.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/factory_init.project.rc \
@@ -342,7 +340,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/hw/meta_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/meta_init.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/hw/meta_init.vendor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/meta_init.vendor.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/hw/multi_init.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/multi_init.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/init.alpslegacy.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.alpslegacy.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/init.bip_ap.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.bip_ap.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/init.bt_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.bt_drv.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/init.cccimdinit.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.cccimdinit.rc \
@@ -393,7 +390,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.mmi.carrier.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mmi.carrier.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.nxp.hardware.nfc@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.nxp.hardware.nfc@1.2-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.tesiai.hardware.hdcpconnection@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.tesiai.hardware.hdcpconnection@1.0-service.rc \
-    vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.trustonic.alps.alps_device@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.trustonic.alps.alps_device@1.1-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/vendor.trustonic.tee@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.trustonic.tee@1.1-service.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/vibrator-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vibrator-mtk-default.rc \
     vendor/motorola/vegas26/proprietary/vendor/etc/init/volte_clientapi_ua.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/volte_clientapi_ua.rc \
@@ -1428,21 +1424,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/etc/security/cacerts_supl/lab/b805b58a.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/b805b58a.0 \
     vendor/motorola/vegas26/proprietary/vendor/etc/security/cacerts_supl/lab/ed7b215e.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/ed7b215e.0 \
     vendor/motorola/vegas26/proprietary/vendor/etc/security/cacerts_supl/lab/ef4b31e6.0:$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts_supl/lab/ef4b31e6.0 \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/plat_pub_versioned.cil:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/plat_pub_versioned.cil \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/plat_sepolicy_vers.txt:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/plat_sepolicy_vers.txt \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/precompiled_sepolicy:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/precompiled_sepolicy \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256 \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/precompiled_sepolicy.product_sepolicy_and_mapping.sha256:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/precompiled_sepolicy.product_sepolicy_and_mapping.sha256 \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256 \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/selinux_denial_metadata:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/selinux_denial_metadata \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_file_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_file_contexts \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_hwservice_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_hwservice_contexts \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_mac_permissions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_mac_permissions.xml \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_property_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_property_contexts \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_seapp_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_seapp_contexts \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_sepolicy.cil:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_sepolicy.cil \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vendor_service_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_service_contexts \
-    vendor/motorola/vegas26/proprietary/vendor/etc/selinux/vndservice_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vndservice_contexts \
     vendor/motorola/vegas26/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
     vendor/motorola/vegas26/proprietary/vendor/etc/simlock_template.dat:$(TARGET_COPY_OUT_VENDOR)/etc/simlock_template.dat \
     vendor/motorola/vegas26/proprietary/vendor/etc/slp_conf:$(TARGET_COPY_OUT_VENDOR)/etc/slp_conf \
@@ -1951,7 +1932,6 @@ PRODUCT_PACKAGES += \
     libaal_mtk \
     libadropbox \
     libaedv \
-    libalps \
     libalsautils-v33 \
     libanc_sn \
     libanc_sn_adapter_front_main \
@@ -2577,8 +2557,6 @@ PRODUCT_PACKAGES += \
     vendor.nxp.hardware.nxpese@1.0 \
     vendor.nxp.nxpnfclegacy@1.0 \
     vendor.tesiai.hardware.hdcpconnection@1.0 \
-    vendor.trustonic.alps.alps_device@1.0 \
-    vendor.trustonic.alps.alps_device@1.1 \
     vendor.trustonic.tee.tui@1.0 \
     vendor.trustonic.tee@1.0 \
     vendor.trustonic.tee@1.1 \
@@ -2646,17 +2624,8 @@ PRODUCT_PACKAGES += \
     vibrator-mtk-default.xml \
     manifest_dn.xml \
     manifest_n.xml \
-    AgentTest \
-    EEReport \
     SN1X0__RF-On.txt \
     TBaseDeviceBinding \
-    aee_exp \
-    apanic_annotate \
-    apanic_copy \
-    apanic_mtk \
-    apanic_save \
-    aplogcat \
-    aplogd \
     atcid \
     ated \
     audiocmdservice_atci \
@@ -2670,17 +2639,13 @@ PRODUCT_PACKAGES += \
     ccci_mdinit \
     ccci_rpcd \
     chipinfo \
-    com_fastbootd \
     conninfra_loader \
     dmc_core \
     eara_io_service \
-    fpc_tee_test \
     fpsgo \
     fuelgauged \
     fuelgauged_nvram \
     gbe \
-    gps_dump \
-    hardware_revisions \
     android.hardware.audio.service.mediatek \
     android.hardware.biometrics.face-service.face-isv \
     android.hardware.biometrics.fingerprint@2.1-goodixservice \
@@ -2705,7 +2670,6 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi@1.0-service-lazy \
     com.motorola.hardware.display.panel-service \
     com.motorola.hardware.display.touch-service \
-    fpc_ident \
     hostapd_vendor \
     motorola.hardware.camera.imgtuner.aidl-service \
     motorola.hardware.fdrcontrol@1.2-service \
@@ -2733,7 +2697,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.pq_aidl-service \
     vendor.nxp.hardware.nfc@1.2-service \
     vendor.tesiai.hardware.hdcpconnection@1.0-service \
-    vendor.trustonic.alps.alps_device@1.1-service \
     vendor.trustonic.tee@1.1-service \
     vtservice_hidl \
     wpa_supplicant_mtk \
@@ -2743,19 +2706,14 @@ PRODUCT_PACKAGES += \
     init.mmi.block_perm \
     init.mmi.boot \
     init.mmi.cap \
-    init.mmi.modem-rfs \
-    init.mmi.shutdown \
     init.mmi.touch \
     init.mmi.usb \
     init.oem.fingerprint2 \
     init.oem.hw \
     ipsec_mon \
-    kpgather \
     kpreadwrite \
     lbs_hidl_service \
-    mbm_spy \
     mcDriverDaemon \
-    memtest_mode \
     meta_tst \
     mnld \
     mot_vsync_psd \
@@ -2774,19 +2732,12 @@ PRODUCT_PACKAGES += \
     nxpnfcinfo \
     pnscr \
     pnscr_cal \
-    pstore_annotate \
     rcs_volte_stack \
-    rsudaemon_proxy \
     rt5512_calibration \
-    smartpa_nvtest \
-    sns_mot_client \
     stp_dump3 \
     thermal_core \
     thermal_intf \
     touch_boost \
-    uart_launcher \
-    utag_spy \
-    vendor_netconfig \
     volte_clientapi_ua \
     volte_rcs_ua \
     wifi_dump \

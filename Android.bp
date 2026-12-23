@@ -9159,40 +9159,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libalps",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libalps.so",
-            ],
-            shared_libs: [
-                "vendor.trustonic.alps.alps_device@1.1",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libbinder",
-                "libhidlbase",
-                "libhidlmemory",
-                "libhidltransport",
-                "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libalsautils-v33",
     owner: "motorola",
     strip: {
@@ -28540,63 +28506,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.trustonic.alps.alps_device@1.0",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.trustonic.alps.alps_device@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.trustonic.alps.alps_device@1.1",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.trustonic.alps.alps_device@1.1.so",
-            ],
-            shared_libs: [
-                "vendor.trustonic.alps.alps_device@1.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.trustonic.tee.tui@1.0",
     owner: "motorola",
     strip: {
@@ -29336,67 +29245,6 @@ prebuilt_etc_xml {
     device_specific: true,
 }
 
-cc_prebuilt_binary {
-    name: "AgentTest",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/AgentTest",
-            ],
-            shared_libs: [
-                "libion",
-                "libion_mtk",
-                "liblog",
-                "libhardware",
-                "libhidlbase",
-                "libutils",
-                "libcutils",
-                "vendor.mediatek.hardware.mmagent@1.0",
-                "vendor.mediatek.hardware.mmagent@1.1",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "EEReport",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/EEReport",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libadropbox",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
 sh_binary {
     name: "SN1X0__RF-On.txt",
     owner: "motorola",
@@ -29415,104 +29263,6 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "libTBaseProvisioning",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "aee_exp",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/aee_exp.sh",
-    filename: "aee_exp.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "apanic_annotate",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/apanic_annotate.sh",
-    filename: "apanic_annotate.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "apanic_copy",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/apanic_copy.sh",
-    filename: "apanic_copy.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "apanic_mtk",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/apanic_mtk.sh",
-    filename: "apanic_mtk.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "apanic_save",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/apanic_save.sh",
-    filename: "apanic_save.sh",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "aplogcat",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/aplogcat",
-            ],
-            shared_libs: [
-                "liblog_vendor",
-                "libcutils",
-                "libz",
-                "libadropbox",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "aplogd",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/aplogd",
-            ],
-            shared_libs: [
-                "liblog_vendor",
-                "libcutils",
-                "libz",
-                "libadropbox",
-                "libutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -29879,36 +29629,6 @@ sh_binary {
 }
 
 cc_prebuilt_binary {
-    name: "com_fastbootd",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/com_fastbootd",
-            ],
-            shared_libs: [
-                "libasyncio",
-                "libbase",
-                "libcutils",
-                "liblog",
-                "libsparse",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "conninfra_loader",
     owner: "motorola",
     target: {
@@ -29984,33 +29704,6 @@ cc_prebuilt_binary {
                 "libcutils",
                 "lib_eara_io_service",
                 "lib_eara_io_timer",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "fpc_tee_test",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/fpc_tee_test",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libMcClient",
                 "libc++",
                 "libc",
                 "libm",
@@ -30138,41 +29831,6 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "gps_dump",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/gps_dump",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libnl",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "hardware_revisions",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/hardware_revisions.sh",
-    filename: "hardware_revisions.sh",
     soc_specific: true,
 }
 
@@ -31030,36 +30688,6 @@ cc_prebuilt_binary {
                 "liblog",
                 "libbase",
                 "com.motorola.hardware.display.touch-V3-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "fpc_ident",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/fpc_ident",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libion",
-                "libcutils",
-                "libMcClient",
                 "libc++",
                 "libc",
                 "libm",
@@ -31994,40 +31622,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "vendor.trustonic.alps.alps_device@1.1-service",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.trustonic.alps.alps_device@1.1-service",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libhidltransport",
-                "libhidlmemory",
-                "libutils",
-                "vendor.trustonic.alps.alps_device@1.1",
-                "vendor.trustonic.alps.alps_device@1.0",
-                "liblog",
-                "libMcClient",
-                "librsumodem",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "vendor.trustonic.tee@1.1-service",
     owner: "motorola",
     target: {
@@ -32183,22 +31777,6 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.mmi.modem-rfs",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/init.mmi.modem-rfs.sh",
-    filename: "init.mmi.modem-rfs.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.mmi.shutdown",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/init.mmi.shutdown.sh",
-    filename: "init.mmi.shutdown.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.mmi.touch",
     owner: "motorola",
     src: "proprietary/vendor/bin/init.mmi.touch.sh",
@@ -32243,35 +31821,6 @@ cc_prebuilt_binary {
                 "liblog",
                 "libforkexecwrap",
                 "libifcutils_mtk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "kpgather",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/kpgather",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libadropbox",
-                "libutils",
-                "libcrypto",
-                "liblog",
                 "libc++",
                 "libc",
                 "libm",
@@ -32351,31 +31900,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "mbm_spy",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/mbm_spy",
-            ],
-            shared_libs: [
-                "libbase",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "mcDriverDaemon",
     owner: "motorola",
     target: {
@@ -32385,35 +31909,6 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "memtest_mode",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/memtest_mode",
-            ],
-            shared_libs: [
-                "libz",
-                "libcutils",
-                "libpower",
-                "libsuspend",
-                "libhardware",
                 "libc++",
                 "libc",
                 "libm",
@@ -32965,14 +32460,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-sh_binary {
-    name: "pstore_annotate",
-    owner: "motorola",
-    src: "proprietary/vendor/bin/pstore_annotate.sh",
-    filename: "pstore_annotate.sh",
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "rcs_volte_stack",
     owner: "motorola",
@@ -33005,32 +32492,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "rsudaemon_proxy",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/rsudaemon_proxy",
-            ],
-            shared_libs: [
-                "liblog",
-                "libalps",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "rt5512_calibration",
     owner: "motorola",
     target: {
@@ -33043,61 +32504,6 @@ cc_prebuilt_binary {
                 "libc",
                 "libdl",
                 "libm",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "smartpa_nvtest",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/smartpa_nvtest",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libnvram",
-                "libfile_op",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "sns_mot_client",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/sns_mot_client",
-            ],
-            shared_libs: [
-                "libhardware",
-                "libhfmanager",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
             ],
         },
     },
@@ -33205,87 +32611,6 @@ cc_prebuilt_binary {
                 "libexpat",
                 "liblog",
                 "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "uart_launcher",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/uart_launcher",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "utag_spy",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/utag_spy",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libbase",
-                "libutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor_netconfig",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/vendor_netconfig",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libnetconfig_vendor",
-                "libc++",
-                "libc",
                 "libm",
                 "libdl",
             ],
