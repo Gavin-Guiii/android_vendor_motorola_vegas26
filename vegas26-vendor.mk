@@ -1983,6 +1983,7 @@ PRODUCT_PACKAGES += \
     libcamalgo.platform \
     libcamalgo.utility \
     libcamalgo.warp \
+    libcamera2ndk_vendor-v33 \
     libcapctrl \
     libcares_naptr \
     libcarrierconfig \
