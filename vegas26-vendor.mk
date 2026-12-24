@@ -41,8 +41,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/vegas26/proprietary/vendor/app/mcRegistry/5020170115e016302017012521300000.tlbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/5020170115e016302017012521300000.tlbin \
     vendor/motorola/vegas26/proprietary/vendor/app/mcRegistry/6b3f5fa0f8cf55a7be2582587d62d63a.drbin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/6b3f5fa0f8cf55a7be2582587d62d63a.drbin \
     vendor/motorola/vegas26/proprietary/vendor/app/mcRegistry/abcd270ea5c44c58bcd3384a2fa2539e.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/abcd270ea5c44c58bcd3384a2fa2539e.tabin \
-    vendor/motorola/vegas26/proprietary/vendor/app/mcRegistry/attpre_6716af0c135559728ae9e9754da47ccd.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/attpre_6716af0c135559728ae9e9754da47ccd.tabin \
-    vendor/motorola/vegas26/proprietary/vendor/app/mcRegistry/cricket_6716af0c135559728ae9e9754da47ccd.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/cricket_6716af0c135559728ae9e9754da47ccd.tabin \
     vendor/motorola/vegas26/proprietary/vendor/app/mcRegistry/e97c270ea5c44c58bcd3384a2fa2539e.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/e97c270ea5c44c58bcd3384a2fa2539e.tabin \
     vendor/motorola/vegas26/proprietary/vendor/app/mcRegistry/ffffffff000000000000000000000003.tabin:$(TARGET_COPY_OUT_VENDOR)/app/mcRegistry/ffffffff000000000000000000000003.tabin \
     vendor/motorola/vegas26/proprietary/vendor/etc/AW_DSP.bin:$(TARGET_COPY_OUT_VENDOR)/etc/AW_DSP.bin \
