@@ -18,7 +18,7 @@ PRODUCT_COPY_FILES += \
 # (EuiccGoogle, below). Android Auto needs GMS and a preinstalled AndroidAutoStub.
 $(call inherit-product-if-exists, vendor/gapps/arm64/arm64-vendor.mk)
 
-# Google eSIM LPA. The euicc feature is declared by the stock vendor.
+# Google eSIM LPA. The euicc feature is declared in vendor.
 PRODUCT_PACKAGES += \
     EuiccGoogle
 

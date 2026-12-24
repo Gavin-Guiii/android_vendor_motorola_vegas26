@@ -2612,17 +2612,10 @@ PRODUCT_PACKAGES += \
     vibrator-mtk-default.xml \
     manifest_dn.xml \
     manifest_n.xml \
-    SN1X0__RF-On.txt \
-    TBaseDeviceBinding \
     atcid \
-    ated \
     audiocmdservice_atci \
-    autobt \
-    aw883xx_cali \
-    batch \
     batt_health \
     bip_ap \
-    bt_dump \
     capsense_reset \
     ccci_mdinit \
     ccci_rpcd \
@@ -2697,7 +2690,6 @@ PRODUCT_PACKAGES += \
     init.oem.fingerprint2 \
     init.oem.hw \
     ipsec_mon \
-    kpreadwrite \
     lbs_hidl_service \
     mcDriverDaemon \
     meta_tst \
@@ -2716,8 +2708,6 @@ PRODUCT_PACKAGES += \
     netdc \
     nvram_daemon \
     nxpnfcinfo \
-    pnscr \
-    pnscr_cal \
     rcs_volte_stack \
     rt5512_calibration \
     stp_dump3 \
@@ -2726,8 +2716,6 @@ PRODUCT_PACKAGES += \
     touch_boost \
     volte_clientapi_ua \
     volte_rcs_ua \
-    wifi_dump \
-    wifitest \
     wlan_assistant \
     wmt_launcher \
     wmt_loader
