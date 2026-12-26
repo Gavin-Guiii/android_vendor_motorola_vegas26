@@ -36,7 +36,7 @@
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-1920x1080" value="60" />
             <Limit name="performance-point-2560x1440" value="30" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" required="true"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.hevc.decoder.secure" type="video/hevc" >
             <Alias name="OMX.MTK.VIDEO.DECODER.HEVC.secure" />
@@ -52,7 +52,7 @@
             <Feature name="adaptive-playback"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-1920x1080" value="30" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" required="true"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.h263.decoder" type="video/3gpp" >
             <Alias name="OMX.MTK.VIDEO.DECODER.H263" />
@@ -75,7 +75,7 @@
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-1920x1080" value="60" />
             <Limit name="performance-point-2560x1440" value="30" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" required="true"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.avc.decoder.secure" type="video/avc" >
             <Alias name="OMX.MTK.VIDEO.DECODER.AVC.secure" />
@@ -91,7 +91,7 @@
             <Feature name="adaptive-playback"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-1920x1080" value="30" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" required="true"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.heif.decoder" type="image/vnd.android.heic" >
             <Alias name="OMX.MTK.VIDEO.DECODER.HEIF" />
@@ -113,7 +113,7 @@
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-1920x1080" value="60" />
             <Limit name="performance-point-2560x1440" value="30" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" required="true"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.vp9.decoder.secure" type="video/x-vnd.on2.vp9" >
             <Alias name="OMX.MTK.VIDEO.DECODER.VP9.secure" />
@@ -129,7 +129,7 @@
             <Feature name="adaptive-playback"/>
             <Limit name="concurrent-instances" max="15" />
             <Limit name="performance-point-1920x1080" value="30" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" required="true"/>
         </MediaCodec>
         <MediaCodec name="c2.android.mpeg4.decoder" type="video/mp4v-es" update="true">
             <Alias name="OMX.google.mpeg4.decoder" />
@@ -237,7 +237,7 @@
             <Limit name="performance-point-1280x720" value="120" />
             <Limit name="performance-point-1920x1080" value="60" />
             <Limit name="performance-point-2560x1440" value="30" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" required="true"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.avc.encoder.secure" type="video/avc" >
             <Limit name="size" min="128x128" max="1920x1080" />
@@ -249,7 +249,7 @@
             <Limit name="bitrate" range="1-60000000" />
             <Limit name="concurrent-instances" max="10" />
             <Limit name="performance-point-1920x1080" value="30" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" required="true"/>
         <Feature name="special-codec" required="true" />
         </MediaCodec>
         <MediaCodec name="c2.mtk.hevc.encoder" type="video/hevc" >
@@ -267,7 +267,7 @@
             <Limit name="performance-point-1280x720" value="120" />
             <Limit name="performance-point-1920x1080" value="60" />
             <Limit name="performance-point-2560x1440" value="30" />
-            <Feature name="can-swap-width-height"/>
+            <Feature name="can-swap-width-height" required="true"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.heif.encoder" type="image/vnd.android.heic" >
             <Limit name="size" min="160x128" max="16383x16383" />
