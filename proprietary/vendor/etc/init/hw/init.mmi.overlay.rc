@@ -94,11 +94,6 @@ service capsense_reset /vendor/bin/capsense_reset
     task_profiles HighEnergySaving ProcessCapacityLow LowIoPriority TimerSlackHigh
     disabled
 
-service vendor.mot_vsync_psd /vendor/bin/mot_vsync_psd
-    class late_start
-    user system
-    group system
-
 service vendor.mmi-cap-sh /vendor/bin/init.mmi.cap.sh
     class core
     user root

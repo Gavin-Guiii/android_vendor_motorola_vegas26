@@ -2692,7 +2692,6 @@ PRODUCT_PACKAGES += \
     mcDriverDaemon \
     meta_tst \
     mnld \
-    mot_vsync_psd \
     motobox \
     mt6660_calibration \
     dumpfaultd.mt6835 \
